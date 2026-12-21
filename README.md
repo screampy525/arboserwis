@@ -2,4 +2,4 @@
 
 Wersja demonstracyjna strony: https://screampy525.github.io/arboserwis/
 
-To wygenerowane pliki, nie edytuj ich ręcznie. Autorzy zdjęć: Serghey Savchuk, LaRon Rosser, Jakob Gausvik-Tvedt, Osman Rana, Joel & Jasmin Førestbird (Unsplash).
+To wygenerowane pliki, nie edytuj ich ręcznie. Zdjęcia: ArboSerwis Beskidy oraz Joel & Jasmin Førestbird (Unsplash).
